@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    ```xml
+
+
+
+    @color/primary
+    @color/primary_dark
+    @color/accent
+    @color/error
+    @color/background
+
+
+
+    @color/primary
+    2dp
+    @color/primary
+    @color/error
+    @color/text_secondary
+
+
+
+    @color/primary
+    8dp
+    16sp
+    false
+    12dp
+
+
+    ```
+</resources>

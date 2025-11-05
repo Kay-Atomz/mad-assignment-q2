@@ -1,0 +1,39 @@
+<resources>
+    <string name="app_name">contactmanager</string>
+
+    <!-- UI Labels -->
+    <string name="label_name">Name</string>
+    <string name="label_phone">Phone Number</string>
+    <string name="label_email">Email Address</string>
+
+    <!-- Button Labels -->
+    <string name="button_save">Save Contact</string>
+    <string name="button_clear">Clear Contact</string>
+    <string name="button_edit_mode">Edit Mode</string>
+    <string name="button_view_mode">View Mode</string>
+
+    <!-- Info Messages -->
+    <string name="info_edit_mode">Edit mode enabled</string>
+    <string name="info_view_mode">View mode enabled</string>
+    <string name="info_no_contact">No contact saved</string>
+
+    <!-- Success Messages -->
+    <string name="success_save">Contact saved successfully</string>
+    <string name="success_clear">Contact cleared successfully</string>
+
+    <!-- Dialog Messages -->
+    <string name="dialog_clear_title">Clear Contact</string>
+    <string name="dialog_clear_message">Are you sure you want to clear the saved contact?</string>
+    <string name="dialog_yes">Yes</string>
+    <string name="dialog_no">No</string>
+
+    <!-- Validation Error Messages -->
+    <string name="error_name_required">Name is required</string>
+    <string name="error_name_invalid">Name must contain only letters and spaces</string>
+    <string name="error_name_too_short">Name must be at least 2 characters</string>
+    <string name="error_phone_required">Phone number is required</string>
+    <string name="error_phone_invalid">Phone number must be exactly 10 digits</string>
+    <string name="error_email_required">Email is required</string>
+    <string name="error_email_invalid">Please enter a valid email address</string>
+    <string name="error_form_invalid">Please fix all errors before saving</string>
+</resources>
